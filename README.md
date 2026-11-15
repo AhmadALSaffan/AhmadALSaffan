@@ -69,6 +69,23 @@ An Arabic-first, right-to-left AI agent for Windows. Connect the model you alrea
 ---
 
 
+### ✈️ [Skypass](https://github.com/AhmadALSaffan/skypass)
+<img src="https://raw.githubusercontent.com/AhmadALSaffan/skypass/main/docs/gifs/skypass-showcase.gif" alt="Skypass demo: animated onboarding and search, the boarding pass printing, and Explore" width="100%" />
+A flight-booking app built in Jetpack Compose: search a global network, choose every seat on a full aircraft map, pay, and watch the boarding pass print out on screen. Supabase runs the backend.
+
+**Tech:** Kotlin • Jetpack Compose • Material 3 • Hilt • Supabase (Auth · Postgres · Realtime) • Ktor • Coil • Coroutines + Flow • Multi-module MVVM + SOLID • JUnit 5 + Turbine
+
+**Features:**
+- Animated onboarding and a search button that turns into a plane and takes off into the results
+- Results laid out as boarding passes, with a price strip, sorting and filters across 924,000 flights for a year
+- Seat maps for the whole aircraft, generated on the server, with a seat for every traveller
+- Full passport details checked as you type, promo codes, and payments that never charge twice
+- A boarding pass that prints from a printer on screen, with a real QR code and Add to Google Wallet
+- Explore: deals and a destination photo grid priced from your nearest airport
+
+---
+
+
 ### 🎬 [Neon Noir](https://github.com/AhmadALSaffan/Neon-Nior)
 <img src="https://raw.githubusercontent.com/AhmadALSaffan/Neon-Nior/master/docs/demo/neon-noir.gif" alt="Neon Noir app demo: mood search, home, library and profile" width="100%" />
 A cinematic dark-themed movie discovery app with a curated editorial home screen, personal watchlist, and Firebase authentication — built with clean MVVM architecture.
