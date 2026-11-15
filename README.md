@@ -70,7 +70,7 @@ An Arabic-first, right-to-left AI agent for Windows. Connect the model you alrea
 
 
 ### ✈️ [Skypass](https://github.com/AhmadALSaffan/skypass)
-<img src="https://raw.githubusercontent.com/AhmadALSaffan/skypass/main/docs/gifs/skypass-showcase.gif" alt="Skypass demo: animated onboarding and search, the boarding pass printing, and Explore" width="100%" />
+<img src="https://raw.githubusercontent.com/AhmadALSaffan/skypass/main/docs/gifs/skypass-demo.gif" alt="Skypass demo: animated onboarding and search, the boarding pass printing, and Explore" width="100%" />
 A flight-booking app built in Jetpack Compose: search a global network, choose every seat on a full aircraft map, pay, and watch the boarding pass print out on screen. Supabase runs the backend.
 
 **Tech:** Kotlin • Jetpack Compose • Material 3 • Hilt • Supabase (Auth · Postgres · Realtime) • Ktor • Coil • Coroutines + Flow • Multi-module MVVM + SOLID • JUnit 5 + Turbine
