@@ -86,6 +86,26 @@ A flight-booking app built in Jetpack Compose: search a global network, choose e
 ---
 
 
+### 💬 [WA Chat Viewer](https://wachatviewer-app.netlify.app)
+<a href="https://wachatviewer-app.netlify.app"><img src="media/wa-chat-viewer.webp" alt="WA Chat Viewer film: an old chat opened again on a phone, with its photos, voice notes, bubble colours and statistics" width="100%" /></a>
+
+An Android app that opens chats exported from WhatsApp and shows them as a chat again, with photos, stickers and voice notes in place. It works fully offline: the app has no internet permission, so chats stay on the phone.
+
+**[Visit the website](https://wachatviewer-app.netlify.app)** • **[Watch the film with sound](https://wachatviewer-app.netlify.app/film.mp4)** • Coming to Google Play • 🔒 Private source code
+
+**Tech:** Kotlin • XML Views • Material 3 • Coroutines • Coil • ML Kit (on-device text recognition) • AndroidX Biometric
+
+**Features:**
+- Reads Android and iPhone exports, including Arabic ones, plus Telegram, Instagram and Messenger exports
+- Search inside chats and the text in photos, and a calendar of every day you talked
+- Relive a chat as a story, a message-by-message replay or a photo slideshow with music
+- Custom bubble colours, backgrounds and fonts, and statistics for every chat
+- App lock, hidden chats and password-encrypted backups
+- English and Arabic, light and dark themes, and a two-page layout on tablets
+
+---
+
+
 ### 🎬 [Neon Noir](https://github.com/AhmadALSaffan/Neon-Nior)
 <img src="https://raw.githubusercontent.com/AhmadALSaffan/Neon-Nior/master/docs/demo/neon-noir.gif" alt="Neon Noir app demo: mood search, home, library and profile" width="100%" />
 A cinematic dark-themed movie discovery app with a curated editorial home screen, personal watchlist, and Firebase authentication — built with clean MVVM architecture.
