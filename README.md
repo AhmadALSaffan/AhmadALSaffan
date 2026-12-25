@@ -86,6 +86,26 @@ A flight-booking app built in Jetpack Compose: search a global network, choose e
 ---
 
 
+### 🌸 [Paxri — باكسري](https://paxri.flashdevhub.com)
+<a href="https://paxri.flashdevhub.com"><img src="media/paxri.webp" alt="Paxri film: the logo's petals come together, then phones show the calories left today, the AI coach, an illustrated workout and the app in English and Arabic" width="100%" /></a>
+
+An Android app for food, water, workouts, steps and weight, with an AI coach that reads your day before it answers. Built in Arabic and English from the first screen, with seven petals from the logo that turn into every picture in the app.
+
+**[Visit the website](https://paxri.flashdevhub.com)** • **[Watch the film with sound](https://github.com/AhmadALSaffan/AhmadALSaffan/blob/main/media/paxri-film.mp4)** • Coming to Google Play • 🔒 Private source code
+
+**Tech:** Kotlin • Jetpack Compose • Material 3 • Hilt • Room • Coroutines + Flow • Firebase (Auth, Firestore, App Check) • TypeScript on Netlify Functions • LLM APIs
+
+**Features:**
+- Log food by search, photo estimate or barcode, and see what is left for the day in one ring
+- AI coach and 7 or 30 day meal and training plans, written in both Arabic and English
+- 605 illustrated exercises, prepared sessions and a live workout screen that keeps count
+- Step counting and GPS walks, with routes cleaned up and drawn on the map
+- Progress as one plain sentence, with weight trends and a weekly summary
+- Spring-physics motion on every screen, light and dark themes, and home screen widgets
+
+---
+
+
 ### 💬 [WA Chat Viewer](https://wachatviewer-app.netlify.app)
 <a href="https://wachatviewer-app.netlify.app"><img src="media/wa-chat-viewer.webp" alt="WA Chat Viewer film: an old chat opened again on a phone, with its photos, voice notes, bubble colours and statistics" width="100%" /></a>
 
