@@ -127,17 +127,20 @@ An Android app that opens chats exported from WhatsApp and shows them as a chat 
 
 
 ### 🎬 [Neon Noir](https://github.com/AhmadALSaffan/Neon-Nior)
-<img src="https://raw.githubusercontent.com/AhmadALSaffan/Neon-Nior/master/docs/demo/neon-noir.gif" alt="Neon Noir app demo: mood search, home, library and profile" width="100%" />
-A cinematic dark-themed movie discovery app with a curated editorial home screen, personal watchlist, and Firebase authentication — built with clean MVVM architecture.
+<a href="https://github.com/AhmadALSaffan/AhmadALSaffan/blob/main/media/neon-noir-film.mp4"><img src="media/neon-noir.webp" alt="Neon Noir film: a phone among cinema tickets and popcorn finds a film by mood, lights the wall with each poster, saves one to the watchlist, and a neon N flickers on" width="100%" /></a>
 
-**Tech:** Kotlin • XML + ViewBinding • Hilt • Retrofit • Room • Firebase Auth • OMDB API • Coroutines + Flow • Paging 3 • Navigation Component • Lottie • BlurView
+An Android app that helps you decide what to watch tonight. Describe a mood in Arabic or English and it ranks films that fit, with a reason for each, on pages lit by the colours of the film's own poster.
+
+**[Download the APK](https://github.com/AhmadALSaffan/Neon-Nior/releases/latest)** • **[Watch the film with sound](https://github.com/AhmadALSaffan/AhmadALSaffan/blob/main/media/neon-noir-film.mp4)**
+
+**Tech:** Kotlin • XML + ViewBinding • Jetpack Compose (onboarding) • Hilt • Retrofit • Room • Firebase Auth • OMDb API • Coroutines + Flow • Navigation Component
 
 **Features:**
-- Email & Google Sign-In via Firebase Auth
-- Curated hero, trending, and recently added editorial rows
-- Real-time search with 400ms debounce and infinite scroll (Paging 3)
-- Personal watchlist and viewing history persisted with Room DB
-- Neo-noir UI with neon pink, purple & cyan accents · Epilogue + Manrope fonts
+- Mood search in Arabic and English that runs on the phone, with strict runtime and year limits
+- A reason for every match, built only from that film's own record
+- A swipeable home hero that takes its light from each poster, and posters that grow into the film page
+- Watchlist, viewing history and a taste profile, saved on the phone
+- Google and email sign-in, with optional two-step verification
 
 
 ---
